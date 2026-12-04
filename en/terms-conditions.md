@@ -111,13 +111,17 @@ Any dispute regarding the printing of vinyl records and products / services rela
 
 This point relates above all, but not only, to the final weight of the record, which can vary due to the production process. Deviations of up to plus / minus 10% do not constitute grounds for complaint.
 
-2. Despite machine cleaning sporadic colour impurities may occur for production reasons. These minor colour variations do not entitle a complaint.
+2. If, due to urgent production requirements or particularly tight production deadlines, it is not possible to carry out a Test Pressing, the Customer is required to waive it. In such cases, the Customer expressly and unconditionally approves the audio quality of the records produced, accepts the sound result obtained from the audio files provided, and waives any claims concerning audio quality issues that could have been identified through listening to and approving the Test Pressing.
 
-3. In the case of pressing orders, additional or reduced production is unavoidable. Over or under-deliveries up to 10 % are to be accepted by the customer. They will be billed accordingly.
+Vinilificio remains liable for any actual manufacturing defects.
 
-4. We are entitled to provide part performances, provided the customer can be reasonably expected to accept them.
+3. Despite machine cleaning sporadic colour impurities may occur for production reasons. These minor colour variations do not entitle a complaint.
 
-5. The pressing moulds made remain the property of the customer for one year. After that they will be disposed of. Moulds, sleeves and labels will be stored properly for a fee for 12 months at the risk of the customer.
+4. In the case of pressing orders, additional or reduced production is unavoidable. Over or under-deliveries up to 10 % are to be accepted by the customer. They will be billed accordingly.
+
+5. We are entitled to provide part performances, provided the customer can be reasonably expected to accept them.
+
+6. The pressing moulds made remain the property of the customer for one year. After that they will be disposed of. Moulds, sleeves and labels will be stored properly for a fee for 12 months at the risk of the customer.
 
 Any changes of the running order will be charged with a administrative fee of 30,00€
 
