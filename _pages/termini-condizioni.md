@@ -117,7 +117,7 @@ Il cliente può richiedere informazioni in merito alla sede di produzione incari
 1. Durante la stampa dei dischi in vinile è inevitabile una produzione di -/+ 10% rispetto alla quantità ordinata. La differenza di quantità dev'essere incondizionatamente accettata dal cilente, e verrà conseguentemente fatturata una volta stabilito l'esatto ammontare della produzione finale.
    
 2. Qualora, per esigenze di lavorazione urgente o per tempistiche di produzione particolarmente ristrette, non sia possibile effettuare il Test Pressing, il Cliente accetta obbligatoriamente di rinunciarvi. In tal caso, il Cliente dichiara di approvare integralmente e incondizionatamente la qualità audio dei dischi prodotti, accettando il risultato sonoro derivante dai file audio forniti e rinunciando a eventuali contestazioni relative alla qualità audio che avrebbero potuto essere rilevate mediante l'ascolto del Test Pressing.
-3. Resta salva la responsabilità di Vinilificio per eventuali difetti di produzione.
+3. Resta salva la responsabilità di Vinilificio per eventuali difetti di produzione .
 
 4. A condizione che non ci sia un effetto negativo irragionevole per il cliente, ci riserviamo il diritto di apportare modifiche tecniche all'oggetto da consegnare, se ciò non ne pregiudica la funzione tecnica.
 
