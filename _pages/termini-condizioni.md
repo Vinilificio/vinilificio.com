@@ -115,12 +115,15 @@ Il cliente può richiedere informazioni in merito alla sede di produzione incari
 
 *IV. Quantità, qualità dei supporti*
 1. Durante la stampa dei dischi in vinile è inevitabile una produzione di -/+ 10% rispetto alla quantità ordinata. La differenza di quantità dev'essere incondizionatamente accettata dal cilente, e verrà conseguentemente fatturata una volta stabilito l'esatto ammontare della produzione finale.
+   
+2. Qualora, per esigenze di lavorazione urgente o per tempistiche di produzione particolarmente ristrette, non sia possibile effettuare il Test Pressing, il Cliente accetta obbligatoriamente di rinunciarvi. In tal caso, il Cliente dichiara di approvare integralmente e incondizionatamente la qualità audio dei dischi prodotti, accettando il risultato sonoro derivante dai file audio forniti e rinunciando a eventuali contestazioni relative alla qualità audio che avrebbero potuto essere rilevate mediante l'ascolto del Test Pressing.
+3. Resta salva la responsabilità di Vinilificio per eventuali difetti di produzione.
 
-2. A condizione che non ci sia un effetto negativo irragionevole per il cliente, ci riserviamo il diritto di apportare modifiche tecniche all'oggetto da consegnare, se ciò non ne pregiudica la funzione tecnica.
+4. A condizione che non ci sia un effetto negativo irragionevole per il cliente, ci riserviamo il diritto di apportare modifiche tecniche all'oggetto da consegnare, se ciò non ne pregiudica la funzione tecnica.
 
-3. Questo punto si riferisce soprattutto, ma non solo, al peso finale del disco, che può variare a causa del processo di produzione. Una variazione del pezo fino a più / meno 10% non costituiscono motivo di reclamo.
+5. Questo punto si riferisce soprattutto, ma non solo, al peso finale del disco, che può variare a causa del processo di produzione. Una variazione del pezo fino a più / meno 10% non costituiscono motivo di reclamo.
 
-4. Per ragioni legate ai processi di produzione dei vinili, nonostante la pulizia della macchina, potrebbero verificarsi sporadiche impurità di colore. Queste piccole variazioni di colore non danno diritto a reclami.
+6. Per ragioni legate ai processi di produzione dei vinili, nonostante la pulizia della macchina, potrebbero verificarsi sporadiche impurità di colore. Queste piccole variazioni di colore non danno diritto a reclami.
 
 *V. Responsabilità/Garanzia*
 1. Al termine della produzione dello stampatore, il cliente riceve una pressatura di prova (test pressing), dopo la quale può rilasciare la liberatoria per la pressatura completa. Dopo il rilascio della liberatoria, il cliente non può più presentare reclami sulle operazioni di lavoro precedenti. Se il cliente non ha specificato una tracklist chiara, non siamo responsabili di eventuali errori risultanti, come ad esempio ordini errati o lati confusi.
